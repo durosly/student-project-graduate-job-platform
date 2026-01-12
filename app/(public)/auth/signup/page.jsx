@@ -1,4 +1,5 @@
 import Link from "next/link";
+import SignupForm from "./__components/signup";
 
 export default function SignupPage() {
 	return (
@@ -13,110 +14,7 @@ export default function SignupPage() {
 							<p className="text-gray-600 mt-2">Join FUPRE Connect today</p>
 						</div>
 
-						<form className="space-y-4">
-							{/* Account Type Selection */}
-							<div className="form-control">
-								<label className="label">
-									<span className="label-text font-semibold">I am a...</span>
-								</label>
-								<div className="flex gap-2">
-									<label className="flex-1">
-										<input
-											type="radio"
-											name="account-type"
-											className="radio radio-primary"
-											value="graduate"
-											defaultChecked
-										/>
-										<span className="ml-2">Graduate</span>
-									</label>
-									<label className="flex-1">
-										<input type="radio" name="account-type" className="radio radio-primary" value="employer" />
-										<span className="ml-2">Employer</span>
-									</label>
-								</div>
-							</div>
-
-							{/* First Name */}
-							<div className="form-control">
-								<label className="label">
-									<span className="label-text font-semibold">First Name</span>
-								</label>
-								<input type="text" placeholder="John" className="input input-bordered focus:input-primary w-full" required />
-							</div>
-
-							{/* Last Name */}
-							<div className="form-control">
-								<label className="label">
-									<span className="label-text font-semibold">Last Name</span>
-								</label>
-								<input type="text" placeholder="Doe" className="input input-bordered focus:input-primary w-full" required />
-							</div>
-
-							{/* Email Field */}
-							<div className="form-control">
-								<label className="label">
-									<span className="label-text font-semibold">Email Address</span>
-								</label>
-								<input
-									type="email"
-									placeholder="you@example.com"
-									className="input input-bordered focus:input-primary w-full"
-									required
-								/>
-							</div>
-
-							{/* Password Field */}
-							<div className="form-control">
-								<label className="label">
-									<span className="label-text font-semibold">Password</span>
-								</label>
-								<input
-									type="password"
-									placeholder="••••••••"
-									className="input input-bordered focus:input-primary w-full"
-									required
-								/>
-								<label className="label">
-									<span className="label-text-alt text-xs text-gray-500">
-										At least 8 characters with uppercase, lowercase, and numbers
-									</span>
-								</label>
-							</div>
-
-							{/* Confirm Password */}
-							<div className="form-control">
-								<label className="label">
-									<span className="label-text font-semibold">Confirm Password</span>
-								</label>
-								<input
-									type="password"
-									placeholder="••••••••"
-									className="input input-bordered focus:input-primary w-full"
-									required
-								/>
-							</div>
-
-							{/* Terms Checkbox */}
-							<label className="label cursor-pointer gap-2 mt-2">
-								<input type="checkbox" className="checkbox checkbox-primary checkbox-sm" required />
-								<span className="label-text text-sm">
-									I agree to the{" "}
-									<Link href="/terms-of-service" className="text-primary font-semibold hover:text-primary-focus">
-										Terms of Service
-									</Link>{" "}
-									and{" "}
-									<Link href="/privacy-policy" className="text-primary font-semibold hover:text-primary-focus">
-										Privacy Policy
-									</Link>
-								</span>
-							</label>
-
-							{/* Sign Up Button */}
-							<button type="submit" className="btn btn-primary w-full text-white font-semibold mt-6">
-								Create Account
-							</button>
-						</form>
+						<SignupForm />
 
 						{/* Divider */}
 						<div className="divider">OR</div>
